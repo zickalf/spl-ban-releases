@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.3.3",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.3.3/SPL_Ban_MCM_v3.3.3.apk",
-  "sha256": "5249dd812c4e0db5aa3eb9e3d75a9f7c1b78b323be8d8885ca9e88a50c6135b5",
-  "changelog": "- Tab Form (Naik LK / Cust Baru & Laporan Tagihan Sales) fit-to-screen & live edit in-place\n- Zoom 2 jari pada Live SPL & Form\n- Label tab Monitoring & perapian tombol LT Saja\n- Update OTA otomatis tanpa input URL manual"
+  "versionCode": 24,
+  "versionName": "3.3.4",
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.3.4/SPL_Ban_MCM_v3.3.4.apk",
+  "sha256": "7a02c950470fafda114dda1c07e8cd5839ace90e3dfe20867a7d3fee8d0f84e0",
+  "changelog": "- Kop surat MCM Umum kembali seperti Spl_mcm.html asli\n- Tab SPL digabung ke dalam tab Form (SPL | Naik LK | Tagihan Sales) dengan 5 tab utama lega\n- Perbaikan total bug double download OTA (single-flight lock + 1 dialog host di MainActivity)\n- Loading progress download % & MB + verifikasi SHA-256 & sertifikat signing"
 }
