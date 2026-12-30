@@ -1,0 +1,7 @@
+{
+  "versionCode": 21,
+  "versionName": "3.3.1",
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.3.1/SPL_Ban_MCM_v3.3.1.apk",
+  "sha256": "20ed608e9e945627a9a40d1d9a5b5bd6c8b0238856df301592c7a55311ece656",
+  "changelog": "- Live In-Place Editing langsung di lembar SPL + Full Fit-to-Screen (1 layar utuh)\n- Pinch-to-zoom 2 jari, tombol Fit Layar (1x) & Zoom 1.5x, serta auto-scroll keyboard\n- Tema Futuristik (Glass & Precision) vs Klasik + 3 aksen kontras tinggi\n- Tab Harga Pricelist, kolom LK di bawah Piutang, & TTD Manager penuh\n- Navigasi 6 tab rapi (Database masuk Settings) & Feedback langsung WA 082223601100"
+}
