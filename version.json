@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5.0",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.5.0/SPL_Ban_MCM_v3.5.0.apk",
-  "sha256": "9103e7528d85c3e91bf85b5ee6d4e5ebdac172ccee173234cd6d140021593f31",
-  "changelog": "- Perbaikan v3.3.5: kontras status bar Light Mode saat ketik, alarm stok habis (0), + Masuk SPL auto-kop merk, sync LK toko, flush draft ON_STOP, Undo & double-back\n- Room DB v9 (MIGRATION_8_9 non-destruktif) & Backup v5 backward-compatible\n- Auto-AUP ke SPL (Sisa LK Aktual, Isi ke Piutang, alarm Overdue), chip Biasa Order Toko Ini, Diskon Bertingkat (5%+2%)+PPN, Qty Cepat (+2..+20)\n- Lampiran hingga 4 foto bukti BG/Transfer ikut terkirim di WA & Email Tagihan Sales\n- Pricelist: Lookup 55+ nama mobil offline, Alternatif Ready saat stok 0 (<=3% diameter Rim sama), Keranjang Penawaran & 1-klik ke SPL\n- Monitoring: Prioritas Hari Ini, Janji Bayar AUP, Rencana Kunjungan + Maps aman + Catatan Kompetitor, Laporan Harian WA, Profil Pintar Toko, & Riwayat Quote"
+  "versionCode": 27,
+  "versionName": "3.6.0",
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.6.0/SPL_Ban_MCM_v3.6.0.apk",
+  "sha256": "fec2c1c3c29c2a08bad8c1cdbc6d540c6f3677ce92964af3afdf25978598472b",
+  "changelog": "v3.6.0 (Build 27):\n• Integrasi End-to-End Android <-> Cloud Supabase Gratis <-> Web Admin Dashboard Live HTTPS (Login, Daftar dengan Invite Code, Lupa Password, & Simpan Sandi Otomatis via Credential Manager).\n• 100% Offline-First Delta Sync (Room v9 -> v10 non-destruktif + WorkManager otomatis 15 menit & pasca-simpan + kompresi TTD/foto).\n• Isolasi ketat AUP & harga override per akun sales (anti-bentrok antar sales via PostgreSQL RLS Multi-Tenant).\n• Arsitektur White-Label Siap Jual: Nama Aplikasi, Kop Surat, Logo, Pricelist, AUP, & DB Toko dapat diubah langsung dari Web Admin 9-Tab tanpa rebuild APK.\n• Pusat Notifikasi Cerdas di TopAppBar (lonceng + badge unread) & Kartu Akun Cloud + pintasan Web Admin di Settings."
 }
