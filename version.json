@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.3.5",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.3.5/SPL_Ban_MCM_v3.3.5.apk",
-  "sha256": "8241a0af888be346f64fa0a45b80cecee97ad1cc19a2cc6ef28673e591767022",
-  "changelog": "- Mode Fokus Mengetik Tab Form: sembunyikan bar bawah (Preview/Galeri/WhatsApp & Bottom Bar) serta collapse header atas menjadi strip <=38dp + tombol Selesai saat keyboard aktif\n- Ruang scroll bawah ekstra saat mengetik tanpa double bottom padding\n- Hardening keamanan OWASP MASVS: anti-ZIP bomb XLSX, wajib SHA-256 & anti-downgrade OTA, FLAG_SECURE saat AppLock aktif, & backup rules ketat"
+  "versionCode": 26,
+  "versionName": "3.5.0",
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.5.0/SPL_Ban_MCM_v3.5.0.apk",
+  "sha256": "9103e7528d85c3e91bf85b5ee6d4e5ebdac172ccee173234cd6d140021593f31",
+  "changelog": "- Perbaikan v3.3.5: kontras status bar Light Mode saat ketik, alarm stok habis (0), + Masuk SPL auto-kop merk, sync LK toko, flush draft ON_STOP, Undo & double-back\n- Room DB v9 (MIGRATION_8_9 non-destruktif) & Backup v5 backward-compatible\n- Auto-AUP ke SPL (Sisa LK Aktual, Isi ke Piutang, alarm Overdue), chip Biasa Order Toko Ini, Diskon Bertingkat (5%+2%)+PPN, Qty Cepat (+2..+20)\n- Lampiran hingga 4 foto bukti BG/Transfer ikut terkirim di WA & Email Tagihan Sales\n- Pricelist: Lookup 55+ nama mobil offline, Alternatif Ready saat stok 0 (<=3% diameter Rim sama), Keranjang Penawaran & 1-klik ke SPL\n- Monitoring: Prioritas Hari Ini, Janji Bayar AUP, Rencana Kunjungan + Maps aman + Catatan Kompetitor, Laporan Harian WA, Profil Pintar Toko, & Riwayat Quote"
 }
