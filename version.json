@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3.4",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.3.4/SPL_Ban_MCM_v3.3.4.apk",
-  "sha256": "7a02c950470fafda114dda1c07e8cd5839ace90e3dfe20867a7d3fee8d0f84e0",
-  "changelog": "- Kop surat MCM Umum kembali seperti Spl_mcm.html asli\n- Tab SPL digabung ke dalam tab Form (SPL | Naik LK | Tagihan Sales) dengan 5 tab utama lega\n- Perbaikan total bug double download OTA (single-flight lock + 1 dialog host di MainActivity)\n- Loading progress download % & MB + verifikasi SHA-256 & sertifikat signing"
+  "versionCode": 25,
+  "versionName": "3.3.5",
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.3.5/SPL_Ban_MCM_v3.3.5.apk",
+  "sha256": "8241a0af888be346f64fa0a45b80cecee97ad1cc19a2cc6ef28673e591767022",
+  "changelog": "- Mode Fokus Mengetik Tab Form: sembunyikan bar bawah (Preview/Galeri/WhatsApp & Bottom Bar) serta collapse header atas menjadi strip <=38dp + tombol Selesai saat keyboard aktif\n- Ruang scroll bawah ekstra saat mengetik tanpa double bottom padding\n- Hardening keamanan OWASP MASVS: anti-ZIP bomb XLSX, wajib SHA-256 & anti-downgrade OTA, FLAG_SECURE saat AppLock aktif, & backup rules ketat"
 }
