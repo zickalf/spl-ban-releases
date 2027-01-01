@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "3.8.1",
+  "versionCode": 34,
+  "versionName": "3.9.0",
   "releaseDate": "02 Januari 2027",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.8.1/SPL_Ban_MCM_v3.8.1.apk",
-  "sha256": "839ebbbdcf51c5e7992d5bc736b15188ba378b18c04c6e0a419d846adadf0e3e",
-  "changelog": "• Perbaikan Total Update OTA Android 14/15 (v3.8.1 — 02 Januari 2027): file staging unduhan kini memakai ekstensi .apk sah (staging_SPL_Ban_MCM_v*.apk) agar PackageManager Android 14/15 lulus verifikasi sertifikat, plus ClipData URI untuk semua OEM & tombol fallback Unduh via Browser\n• Rombak Total Visual Atelier Graphite & Warm Ivory (Bebas Kesan UI AI): Mode Terang kini memakai Warm Alabaster (#F6F5F2), TopAppBar putih editorial berlogo mini resmi + garis aksen merah-otomotif; Mode Gelap memakai Machined Carbon (#0B0C0F) + Copper Gold (#E59A3C)\n• Shell Navigasi & Komponen Baru di Setiap Layar: Bottom Bar berubah ke Anchored Industrial Tab Bar bergaris indikator atas tajam, sub-tab Form (SPL | Naik LK | Tagihan) memakai Segmented Switcher modern, & setiap kartu Pricelist kini punya strip warna merek (Biru Sailun, Merah Dayton, Charcoal MCM)"
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.9.0/SPL_Ban_MCM_v3.9.0.apk",
+  "sha256": "1f9123ecf147d74aa1c5e7e8dede0a7159d6726ed1cb24de9234c42e851332aa",
+  "changelog": "• Redesign Total UI/UX Google Stitch NiagaSPL (v3.9.0 — 02 Januari 2027): palet Deep Cobalt Navy (#0F3D91), Electric Blue (#2563EB), & WhatsApp Emerald (#16A34A) pada Mode Terang (#F8FAFC) & Machined Slate Gelap (#0F1115) dengan angka tabular-nums & tombol Full-Pill modern\n• Shell & 5 Tab Baru: TopAppBar bersih ber-pill status Synced/Offline + badge notifikasi Crimson, Bottom Bar berkapsul aktif biru lembut, sub-tab Form Full-Pill (SPL | Naik LK | Tagihan), kartu Pricelist + Keranjang Multi-Quote, & Monitoring Prioritas Hari Ini + Grid KPI 2x2\n• Perbaikan Kritis OTA Android 14–17 (Anti BAL_BLOCK): deteksi foreground/background otomatis saat unduhan selesai, notifikasi APK Siap Dipasang, & tombol 1-ketuk Pasang Sekarang (APK Siap) tanpa mengunduh ulang\n• Web Admin Live Dual-Theme Stitch: Mode Terang (Ringkasan SPL & Tagihan) & Mode Gelap (Cloud Cockpit) dengan Kode Organisasi siap salin, Grafik Volume Penjualan per Salesman, & Bar Aging Piutang AUP"
 }
