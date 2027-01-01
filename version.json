@@ -1,8 +1,8 @@
 {
-    "versionCode":  30,
-    "versionName":  "3.7.2",
-    "releaseDate":  "01 Januari 2027",
-    "apkUrl":  "https://github.com/zickalf/spl-ban-releases/releases/download/v3.7.2/SPL_Ban_MCM_v3.7.2.apk",
-    "sha256":  "26e3f41dce98fcf5347b1f35006245644afc1133e69271e9882581bbab3e4dfd",
-    "changelog":  "Rilis: 01 Januari 2027\n- Changelog kini menampilkan tanggal rilis lengkap (hari, bulan, tahun) di menu Tentang Aplikasi & popup OTA.\n- Pesan Cek Update diperjelas menjadi \"Sudah versi terakhir (v3.7.2 • Build 30)\" lengkap dengan versi & build.\n- Deteksi Update Otomatis saat Standby (tanpa perlu close & buka ulang aplikasi): pemantau foreground + WorkManager berkala 15 menit otomatis mengirim notifikasi & pilihan Update Sekarang / Nanti.\n- Pengingat Login Akun Cloud walau Menggunakan Mode Offline: strip pengingat tipis non-intrusif di atas (sembunyi otomatis saat mengetik) + pengingat berkala agar data SPL, Pricelist & AUP tersinkron aman.\n- Semua 14 fitur tetap terbuka gratis (Free Open Access) + hardening keamanan OWASP MASVS (nonce anti-spoofing notifikasi, VISIBILITY_PRIVATE lock-screen, & proteksi auto_backups)."
+  "versionCode": 31,
+  "versionName": "3.7.3",
+  "releaseDate": "01 Januari 2027",
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.7.3/SPL_Ban_MCM_v3.7.3.apk",
+  "sha256": "7e92b82b61d8b5f5b8dadb312f46ed2f3d00663773ee162627bed11b1242c992",
+  "changelog": "• Security Hardening v3.7.3 (01 Januari 2027) — Menutup seluruh celah hasil red-team audit Android, Web Admin & Supabase Cloud\n• Android Keystore AES-256-GCM: Backup otomatis mingguan kini terenkripsi hardware (.enc) & file backup plaintext lama dibersihkan otomatis\n• Anti-Repackaging Guard: Verifikasi sertifikat rilis resmi sebelum sinkronisasi Cloud & status verifikasi tampil di layar About\n• Hardening OTA & Sign-Out: Allowlist 5 host resmi GitHub OTA (tanpa wildcard), Cache-Control no-cache, serta pembersihan total shared_spl, notifikasi, & profil sensitif saat keluar/ganti akun\n• Supabase Cloud & Web Admin Hardening: Server-side feature lock triggers (tetap Free Open Access), blokir anon/cross-tenant oracle, SheetJS 0.20.3 + SRI, CSP/HSTS/X-Frame-Options, sanitasi Excel Formula Injection, validasi magic-byte logo, & rotasi kode undangan 1 klik"
 }
