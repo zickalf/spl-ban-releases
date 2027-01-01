@@ -1,7 +1,8 @@
 {
-    "versionCode":  29,
-    "versionName":  "3.7.1",
-    "apkUrl":  "https://github.com/zickalf/spl-ban-releases/releases/download/v3.7.1/SPL_Ban_MCM_v3.7.1.apk",
-    "sha256":  "910be6feecb2706a06bbcfa19ac1073666e943426fe3a38fa7fd8ef0dceec905",
-    "changelog":  "- Mode Akses Penuh Gratis (Free Open Access): seluruh 14 fitur lanjutan (#6-#19) di Android & Web Admin dibuka 100% gratis tanpa kunci fitur & tanpa watermark trial.\n- Update OTA Tidak Memaksa: saat versi baru terdeteksi, muncul pilihan jelas \"Update Sekarang\" atau \"Nanti\" (tidak otomatis memaksa download).\n- Progres Unduhan OTA Akurat (% & MB): indikator persentase besar (0%-100%) + ukuran MB real-time, tombol \"Batal\" yang memutus koneksi langsung tanpa lag, serta hemat kuota (reuse APK terverifikasi jika baru mengaktifkan izin instalasi)."
+    "versionCode":  30,
+    "versionName":  "3.7.2",
+    "releaseDate":  "01 Januari 2027",
+    "apkUrl":  "https://github.com/zickalf/spl-ban-releases/releases/download/v3.7.2/SPL_Ban_MCM_v3.7.2.apk",
+    "sha256":  "26e3f41dce98fcf5347b1f35006245644afc1133e69271e9882581bbab3e4dfd",
+    "changelog":  "Rilis: 01 Januari 2027\n- Changelog kini menampilkan tanggal rilis lengkap (hari, bulan, tahun) di menu Tentang Aplikasi & popup OTA.\n- Pesan Cek Update diperjelas menjadi \"Sudah versi terakhir (v3.7.2 • Build 30)\" lengkap dengan versi & build.\n- Deteksi Update Otomatis saat Standby (tanpa perlu close & buka ulang aplikasi): pemantau foreground + WorkManager berkala 15 menit otomatis mengirim notifikasi & pilihan Update Sekarang / Nanti.\n- Pengingat Login Akun Cloud walau Menggunakan Mode Offline: strip pengingat tipis non-intrusif di atas (sembunyi otomatis saat mengetik) + pengingat berkala agar data SPL, Pricelist & AUP tersinkron aman.\n- Semua 14 fitur tetap terbuka gratis (Free Open Access) + hardening keamanan OWASP MASVS (nonce anti-spoofing notifikasi, VISIBILITY_PRIVATE lock-screen, & proteksi auto_backups)."
 }
