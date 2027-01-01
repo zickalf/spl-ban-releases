@@ -1,7 +1,7 @@
 {
-    "versionCode":  28,
-    "versionName":  "3.7.0",
-    "apkUrl":  "https://github.com/zickalf/spl-ban-releases/releases/download/v3.7.0/SPL_Ban_MCM_v3.7.0.apk",
-    "sha256":  "6a4823aeb137e7bbef29ed50701e0fdaa67b88f13d41b2cfaed869ede47df373",
-    "changelog":  "- Fix tuntas 10 bug audit v3.6.0: AUP lunas/hapus bersih otomatis di HP, status approval SPL/Kredit tampil di Riwayat, sync 2 arah penuh saat ganti HP/reinstall, isolasi total saat ganti akun, Save Password Credential Manager, prioritas harga override deterministik (Per-Sales > Wilayah > Global), kode undangan wajib valid, anti-duplikat upload AUP Web Admin, kop MCM Umum tetap PURWOKERTO + dukungan kop ke-4+, dan soft-delete sinkron ke cloud.\n- Sistem Kunci Fitur & Lisensi Owner (SUPER_ADMIN): 14 toggle fitur individu (#6-#19), kuota seat aktif, masa berlaku, watermark trial otomatis, anti-tamper PostgreSQL RLS + Trigger + enkripsi Android Keystore AES-256-GCM (grace period offline 7 hari + deteksi mundur jam).\n- CV. MCM berstatus OWNER_UNLIMITED (seluruh 14 fitur terbuka permanen tanpa watermark).\n- Tab 10 Super Admin (Lisensi & Klien) di Web Admin Live untuk mengelola organisasi distributor, lisensi, dan broadcast LICENSE_UPDATE real-time."
+    "versionCode":  29,
+    "versionName":  "3.7.1",
+    "apkUrl":  "https://github.com/zickalf/spl-ban-releases/releases/download/v3.7.1/SPL_Ban_MCM_v3.7.1.apk",
+    "sha256":  "910be6feecb2706a06bbcfa19ac1073666e943426fe3a38fa7fd8ef0dceec905",
+    "changelog":  "- Mode Akses Penuh Gratis (Free Open Access): seluruh 14 fitur lanjutan (#6-#19) di Android & Web Admin dibuka 100% gratis tanpa kunci fitur & tanpa watermark trial.\n- Update OTA Tidak Memaksa: saat versi baru terdeteksi, muncul pilihan jelas \"Update Sekarang\" atau \"Nanti\" (tidak otomatis memaksa download).\n- Progres Unduhan OTA Akurat (% & MB): indikator persentase besar (0%-100%) + ukuran MB real-time, tombol \"Batal\" yang memutus koneksi langsung tanpa lag, serta hemat kuota (reuse APK terverifikasi jika baru mengaktifkan izin instalasi)."
 }
