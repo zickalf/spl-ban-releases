@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "3.6.0",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.6.0/SPL_Ban_MCM_v3.6.0.apk",
-  "sha256": "fec2c1c3c29c2a08bad8c1cdbc6d540c6f3677ce92964af3afdf25978598472b",
-  "changelog": "v3.6.0 (Build 27):\n• Integrasi End-to-End Android <-> Cloud Supabase Gratis <-> Web Admin Dashboard Live HTTPS (Login, Daftar dengan Invite Code, Lupa Password, & Simpan Sandi Otomatis via Credential Manager).\n• 100% Offline-First Delta Sync (Room v9 -> v10 non-destruktif + WorkManager otomatis 15 menit & pasca-simpan + kompresi TTD/foto).\n• Isolasi ketat AUP & harga override per akun sales (anti-bentrok antar sales via PostgreSQL RLS Multi-Tenant).\n• Arsitektur White-Label Siap Jual: Nama Aplikasi, Kop Surat, Logo, Pricelist, AUP, & DB Toko dapat diubah langsung dari Web Admin 9-Tab tanpa rebuild APK.\n• Pusat Notifikasi Cerdas di TopAppBar (lonceng + badge unread) & Kartu Akun Cloud + pintasan Web Admin di Settings."
+    "versionCode":  28,
+    "versionName":  "3.7.0",
+    "apkUrl":  "https://github.com/zickalf/spl-ban-releases/releases/download/v3.7.0/SPL_Ban_MCM_v3.7.0.apk",
+    "sha256":  "6a4823aeb137e7bbef29ed50701e0fdaa67b88f13d41b2cfaed869ede47df373",
+    "changelog":  "- Fix tuntas 10 bug audit v3.6.0: AUP lunas/hapus bersih otomatis di HP, status approval SPL/Kredit tampil di Riwayat, sync 2 arah penuh saat ganti HP/reinstall, isolasi total saat ganti akun, Save Password Credential Manager, prioritas harga override deterministik (Per-Sales > Wilayah > Global), kode undangan wajib valid, anti-duplikat upload AUP Web Admin, kop MCM Umum tetap PURWOKERTO + dukungan kop ke-4+, dan soft-delete sinkron ke cloud.\n- Sistem Kunci Fitur & Lisensi Owner (SUPER_ADMIN): 14 toggle fitur individu (#6-#19), kuota seat aktif, masa berlaku, watermark trial otomatis, anti-tamper PostgreSQL RLS + Trigger + enkripsi Android Keystore AES-256-GCM (grace period offline 7 hari + deteksi mundur jam).\n- CV. MCM berstatus OWNER_UNLIMITED (seluruh 14 fitur terbuka permanen tanpa watermark).\n- Tab 10 Super Admin (Lisensi & Klien) di Web Admin Live untuk mengelola organisasi distributor, lisensi, dan broadcast LICENSE_UPDATE real-time."
 }
