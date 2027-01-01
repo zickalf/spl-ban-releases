@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "3.8.0",
+  "versionCode": 33,
+  "versionName": "3.8.1",
   "releaseDate": "02 Januari 2027",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.8.0/SPL_Ban_MCM_v3.8.0.apk",
-  "sha256": "3e6c7854724b673251c7f10531fb66cb050a456638605125ef9d8a569f758c0a",
-  "changelog": "• Redesign Visual Automotive Precision v3.8.0 (02 Januari 2027) via ArtCraft Suite (FigCraft & PhotoCraft) — tampilan industrial matte-graphite, titanium slate & signal amber yang berwibawa dan bebas kesan template AI\n• Aset Vektor & Hero Kustom ArtCraft: 5 ikon segmen ban presisi (PCR, SUV, LT/C, UHP, MT) di Pricelist, 3 ilustrasi empty-state kustom (Pricelist, Riwayat, Monitoring), & backdrop matte-graphite PhotoCraft di Login & Tentang Aplikasi\n• Fitur Baru — Poster Penawaran Harga Ban Instan (JPG ke WhatsApp): pilih ukuran di Keranjang Quote Pricelist + diskon bertingkat/PPN lalu kirim 1-klik berbentuk brosur gambar resmi (Sailun/Dayton/MCM)\n• Upgrade Monitoring & Aksesibilitas Outdoor WCAG AA: Radial Gauge visual target LT 30 Toko/Bulan, kontras tombol & badge stok lulus WCAG AA di bawah sinar matahari, serta Web Admin Live v3.8.0 dengan logo resmi CV. MCM & Cetak Katalog Pricelist PDF"
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.8.1/SPL_Ban_MCM_v3.8.1.apk",
+  "sha256": "839ebbbdcf51c5e7992d5bc736b15188ba378b18c04c6e0a419d846adadf0e3e",
+  "changelog": "• Perbaikan Total Update OTA Android 14/15 (v3.8.1 — 02 Januari 2027): file staging unduhan kini memakai ekstensi .apk sah (staging_SPL_Ban_MCM_v*.apk) agar PackageManager Android 14/15 lulus verifikasi sertifikat, plus ClipData URI untuk semua OEM & tombol fallback Unduh via Browser\n• Rombak Total Visual Atelier Graphite & Warm Ivory (Bebas Kesan UI AI): Mode Terang kini memakai Warm Alabaster (#F6F5F2), TopAppBar putih editorial berlogo mini resmi + garis aksen merah-otomotif; Mode Gelap memakai Machined Carbon (#0B0C0F) + Copper Gold (#E59A3C)\n• Shell Navigasi & Komponen Baru di Setiap Layar: Bottom Bar berubah ke Anchored Industrial Tab Bar bergaris indikator atas tajam, sub-tab Form (SPL | Naik LK | Tagihan) memakai Segmented Switcher modern, & setiap kartu Pricelist kini punya strip warna merek (Biru Sailun, Merah Dayton, Charcoal MCM)"
 }
