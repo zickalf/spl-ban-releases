@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "4.0.0",
+  "versionCode": 36,
+  "versionName": "4.0.1",
   "releaseDate": "02 Januari 2027",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v4.0.0/SPL_Ban_MCM_v4.0.0.apk",
-  "sha256": "a56b47f31b43ce04861127ac31800b95a1318c4653b45c477daf3c897df2dc5d",
-  "changelog": "v4.0.0 (Build 35 - 02 Januari 2027):\n- 6-Theme Visual Switcher (Enterprise Light, Liquid Glass Spatial, Bento Telemetry AI, Automotive HUD, Structural Cyber-Ledger, Spatial Cockpit 3.0) aktif penuh di Mode Terang, Gelap, Mode Sederhana, HP & Tablet\n- Tombol cepat Ganti Tema (ikon Palet) & Pencarian Global Kilat (ikon Cari) langsung di TopBar atas\n- Smart Repeat Order + Price-Diff Guard: cek otomatis selisih harga pricelist terbaru saat duplikat SPL lama\n- Kalkulator Estimasi Insentif & Komisi Pribadi (100% Offline) di tab Monitoring\n- Rekap Tutup Bulan 1-Tap Executive Report siap kirim WhatsApp ke SPV/Manager\n- Kalkulator Estimasi Muatan & Validator Stok Otomatis di Keranjang Multi-Quote Pricelist\n- Web Admin Live v4.0.0 ikut mendukung 6 tema + pintasan Ctrl+K / Cmd+K"
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v4.0.1/SPL_Ban_MCM_v4.0.1.apk",
+  "sha256": "c934ac03eba62e6a62fcb875d455e3ca795137e1e09dddb1976c1d507d1010ea",
+  "changelog": "v4.0.1 (Build 36 - 02 Januari 2027):\n- Tema Structural Cyber-Ledger (kertas batu #F4F3EE, border tinta tegas 1.5dp, blok hijau limau #C8FF32, sudut tajam 2dp) kini menjadi tema bawaan (default) di Android & Web Admin Live\n- Seluruh 6 tema tetap bisa diganti instan lewat ikon Palet di TopBar atau Settings\n- Perbaikan sinkronisasi aktivasi akun Cloud (Supabase): aktivasi akun sales oleh Admin kini otomatis mengonfirmasi email Auth agar langsung bisa login tanpa hambatan link kadaluarsa"
 }
