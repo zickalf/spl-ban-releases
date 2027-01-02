@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "3.9.0",
+  "versionCode": 35,
+  "versionName": "4.0.0",
   "releaseDate": "02 Januari 2027",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v3.9.0/SPL_Ban_MCM_v3.9.0.apk",
-  "sha256": "1f9123ecf147d74aa1c5e7e8dede0a7159d6726ed1cb24de9234c42e851332aa",
-  "changelog": "• Redesign Total UI/UX Google Stitch NiagaSPL (v3.9.0 — 02 Januari 2027): palet Deep Cobalt Navy (#0F3D91), Electric Blue (#2563EB), & WhatsApp Emerald (#16A34A) pada Mode Terang (#F8FAFC) & Machined Slate Gelap (#0F1115) dengan angka tabular-nums & tombol Full-Pill modern\n• Shell & 5 Tab Baru: TopAppBar bersih ber-pill status Synced/Offline + badge notifikasi Crimson, Bottom Bar berkapsul aktif biru lembut, sub-tab Form Full-Pill (SPL | Naik LK | Tagihan), kartu Pricelist + Keranjang Multi-Quote, & Monitoring Prioritas Hari Ini + Grid KPI 2x2\n• Perbaikan Kritis OTA Android 14–17 (Anti BAL_BLOCK): deteksi foreground/background otomatis saat unduhan selesai, notifikasi APK Siap Dipasang, & tombol 1-ketuk Pasang Sekarang (APK Siap) tanpa mengunduh ulang\n• Web Admin Live Dual-Theme Stitch: Mode Terang (Ringkasan SPL & Tagihan) & Mode Gelap (Cloud Cockpit) dengan Kode Organisasi siap salin, Grafik Volume Penjualan per Salesman, & Bar Aging Piutang AUP"
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v4.0.0/SPL_Ban_MCM_v4.0.0.apk",
+  "sha256": "a56b47f31b43ce04861127ac31800b95a1318c4653b45c477daf3c897df2dc5d",
+  "changelog": "v4.0.0 (Build 35 - 02 Januari 2027):\n- 6-Theme Visual Switcher (Enterprise Light, Liquid Glass Spatial, Bento Telemetry AI, Automotive HUD, Structural Cyber-Ledger, Spatial Cockpit 3.0) aktif penuh di Mode Terang, Gelap, Mode Sederhana, HP & Tablet\n- Tombol cepat Ganti Tema (ikon Palet) & Pencarian Global Kilat (ikon Cari) langsung di TopBar atas\n- Smart Repeat Order + Price-Diff Guard: cek otomatis selisih harga pricelist terbaru saat duplikat SPL lama\n- Kalkulator Estimasi Insentif & Komisi Pribadi (100% Offline) di tab Monitoring\n- Rekap Tutup Bulan 1-Tap Executive Report siap kirim WhatsApp ke SPV/Manager\n- Kalkulator Estimasi Muatan & Validator Stok Otomatis di Keranjang Multi-Quote Pricelist\n- Web Admin Live v4.0.0 ikut mendukung 6 tema + pintasan Ctrl+K / Cmd+K"
 }
