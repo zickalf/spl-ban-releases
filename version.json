@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "4.0.1",
+  "versionCode": 37,
+  "versionName": "4.1.0",
   "releaseDate": "02 Januari 2027",
-  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v4.0.1/SPL_Ban_MCM_v4.0.1.apk",
-  "sha256": "c934ac03eba62e6a62fcb875d455e3ca795137e1e09dddb1976c1d507d1010ea",
-  "changelog": "v4.0.1 (Build 36 - 02 Januari 2027):\n- Tema Structural Cyber-Ledger (kertas batu #F4F3EE, border tinta tegas 1.5dp, blok hijau limau #C8FF32, sudut tajam 2dp) kini menjadi tema bawaan (default) di Android & Web Admin Live\n- Seluruh 6 tema tetap bisa diganti instan lewat ikon Palet di TopBar atau Settings\n- Perbaikan sinkronisasi aktivasi akun Cloud (Supabase): aktivasi akun sales oleh Admin kini otomatis mengonfirmasi email Auth agar langsung bisa login tanpa hambatan link kadaluarsa"
+  "apkUrl": "https://github.com/zickalf/spl-ban-releases/releases/download/v4.1.0/SPL_Ban_MCM_v4.1.0.apk",
+  "sha256": "775d39379b79adeba51daaadb1c9345fe87b39f31c05aa5506dcaabf0a10aed4",
+  "changelog": "v4.1.0 (Build 37 - 02 Januari 2027):\n- Master Pricelist, Ukuran Ban, Stok 3 Gudang (Purwokerto/Solo/Semarang) & Master AUP kini 100% dikelola terpusat di Web Admin (Auto-Sync otomatis tiap 15 menit)\n- 5 Area Resmi (Semarang Barat, Semarang Timur, Purwokerto, Solo, Jogja) & isolasi per Area / per Sales + 3 badge stok gudang di Pricelist\n- Panduan Ukuran Ban Mobil Indonesia (100+ model mobil offline: OEM, Upgrade, PSI, & Pattern Sailun/Dayton)\n- Tutorial Panduan Awal 6 Langkah setelah install + Acak Tema Mingguan Otomatis (tiap Senin, default Structural Cyber-Ledger)\n- Jadwal Kunjungan disembunyikan khusus untuk edisi Pro\n- Approval SPL Web dengan Auto-TTD Profil (Admin/SPV/Manager) + Notifikasi & Kirim Email SPL + Setting Aging AUP dinamis dari Web Admin"
 }
